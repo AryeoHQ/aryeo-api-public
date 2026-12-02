@@ -15960,7 +15960,7 @@
       "OrderPaymentCollectionSource": {
         "title": "OrderPaymentCollectionSource",
         "type": "string",
-        "description": "The source of the payment collection.",
+        "description": "The source of the payment collection. EXTERNAL_INVOICE marks a payment for an order invoiced and tax-reported outside Aryeo; the order is never committed to the tax provider.",
         "example": "CASH",
         "minLength": 1,
         "maxLength": 255,
@@ -15974,7 +15974,8 @@
           "CONCIERGE",
           "CASH",
           "CHECK",
-          "OTHER"
+          "OTHER",
+          "EXTERNAL_INVOICE"
         ]
       },
       "Payment": {
