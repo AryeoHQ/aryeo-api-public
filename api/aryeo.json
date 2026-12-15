@@ -19155,8 +19155,13 @@
                   "integer",
                   "null"
                 ],
-                "description": "The total count of all listings, or null if not requested.",
-                "example": 42
+                "description": "The total count of all listings, or null if not requested. It is capped at 1,000 only when all_listings_is_capped is true.",
+                "example": 1000
+              },
+              "all_listings_is_capped": {
+                "type": "boolean",
+                "description": "Whether all_listings is capped because more than 1,000 listings match the ad-hoc filter. False when all_listings was not requested.",
+                "example": true
               },
               "views": {
                 "type": "object",
@@ -19170,6 +19175,7 @@
             },
             "required": [
               "all_listings",
+              "all_listings_is_capped",
               "views"
             ],
             "additionalProperties": false
