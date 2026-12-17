@@ -21867,10 +21867,13 @@
             "maxLength": 36
           },
           "customer_group_id": {
-            "type": "string",
+            "type": [
+              "string",
+              "null"
+            ],
             "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$",
             "example": "00000000-0000-4000-8000-000000000000",
-            "description": "ID of the customer group to associate with the order form session. UUID Version 4.",
+            "description": "Current customer team ID to associate with the order form session. The team must belong to the authenticated company.",
             "format": "uuid",
             "minLength": 36,
             "maxLength": 36
